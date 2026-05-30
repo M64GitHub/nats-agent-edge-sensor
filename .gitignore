@@ -1,0 +1,11 @@
+# Go build output
+/bridge
+/mock-esp32
+*.test
+
+# Node
+node_modules/
+
+# Local env / logs
+.env
+*.log

@@ -1,0 +1,21 @@
+{
+  "name": "nats-agent-edge-sensor-agent",
+  "version": "0.1.0",
+  "description": "Tool-calling LLM agent that reads an ESP32 chip-temp sensor across two NATS systems",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nats-io/transport-node": "^3.4.0",
+    "@synadia-ai/agent-service": "^0.5.2",
+    "@synadia-ai/agents": "^0.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.6.0"
+  }
+}
