@@ -38,10 +38,10 @@ reading.
         🖥  localhost:4222  (edge)  🖥
                 ▲
                 │  answers ionode-01.hal.chip_temp  →  "67.0"
-   ┌────────────┴─────────────┐
+   ┌────────────┴───────────────┐
    │  ESP32  (or cmd/mock-esp32)│
-   │  on-chip temperature      │
-   └──────────────────────────┘
+   │  on-chip temperature       │
+   └────────────────────────────┘
 ```
 
 The agent never knows the sensor lives on a different NATS domain. It just
